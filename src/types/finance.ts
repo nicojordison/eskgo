@@ -5,6 +5,7 @@ export type Transaction = {
   date: string
   amount: number
   mark: string
+  method?: string
   card: string
 }
 

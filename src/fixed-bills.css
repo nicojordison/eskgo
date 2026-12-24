@@ -1,0 +1,41 @@
+.fb{display:grid;gap:18px;min-width:0}.fb h1,.fb h2,.fb p{margin:0}.fb h1{font-size:32px;letter-spacing:-1.3px}.fb h2{font-size:18px;font-weight:500}.fb p,.fb small,.fb label{color:#99999f;font-size:12px}.fb-tools,.fb-tools>div{display:flex;align-items:end;justify-content:space-between;gap:10px;flex-wrap:wrap}.fb label{display:grid;gap:6px}.fb select,.fb input,.fb-tools button:not(.button-lime),.fb-dialog button:not(.button-lime){background:#171719;color:#eee;border:1px solid #333337;border-radius:12px;padding:10px 12px}.fb-stats{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px}.fb-stats article{flex:1 0 200px;background:#111113;border:1px solid #242427;border-radius:18px;padding:18px;display:grid;gap:8px;scroll-snap-align:start}.fb-stats strong{font-size:24px;color:#e5ffb5;font-weight:500}.fb-panel{background:#111113;border:1px solid #242427;border-radius:20px;padding:18px;min-width:0}.fb-income{background:#1d1b20}.fb-panel>p{margin:4px 0 12px}.fb-scroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-color:#626269 #202024;scrollbar-width:thin}.fb table{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%;font-size:12px;font-variant-numeric:tabular-nums}.fb th,.fb td{padding:6px 5px;text-align:left;border-bottom:1px solid #29292c;white-space:nowrap;min-width:96px}.fb th{font-weight:500}.fb th:first-child{position:sticky;left:0;z-index:2;background:#111113;min-width:210px;max-width:210px;white-space:normal;box-shadow:5px 0 8px -7px #aaa}.fb-income th:first-child{background:#1d1b20}.fb th button{background:none;border:0;text-align:left;color:inherit}.fb-cell{border:0;border-radius:6px;background:#222226;color:#ccc;padding:7px;width:91px;text-align:left;font-size:11px}.fb-cell.paid{background:#233127;color:#c0e5ac}.fb-total{color:#e5ffb5}.fb-hint{display:none}.fb-overlay{position:fixed;inset:0;background:#000a;z-index:30;display:grid;place-items:center;padding:16px}.fb-dialog{width:min(100%,400px);background:#171719;border:1px solid #333;border-radius:20px;padding:24px;display:grid;gap:14px}
+@media(max-width:700px){.fb-stats{margin-right:-16px;padding-right:24px}.fb-stats article{flex:0 0 78%}.fb-panel{padding:12px}.fb th:first-child{min-width:130px;max-width:130px}.fb-hint{display:block}.fb-tools>div{width:100%}.fb-tools button{flex:1}.fb-stats strong{font-size:22px}}
+.fb-tools{align-items:end}.fb-selects,.fb-actions{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.fb-tools select{width:auto;max-width:180px}.fb-actions button{font-family:inherit;font-size:12px!important;font-weight:600;min-height:42px}.fb-check{display:flex!important;align-items:center;gap:8px!important}.fb-check input{width:17px;height:17px;accent-color:#e5ffb5}.fb-stats article{padding:12px 15px;gap:4px}.fb-stats strong{font-size:21px}.fb-dialog{max-height:90dvh;overflow:auto}.fb-dialog label input,.fb-dialog label select{width:100%;color:#eee}.fb-dialog .fb-check input{width:17px}.fb-cell:focus-visible{outline:2px solid #e5ffb5}
+@media(max-width:700px){.fb-tools{display:grid;gap:12px}.fb-selects,.fb-actions{width:auto}.fb-actions button{flex:1}.fb-stats article{flex:0 0 68%;padding:10px 12px}.fb-stats strong{font-size:19px}.fb-overlay{align-items:end;padding:0}.fb-sheet{width:100%;border-radius:22px 22px 0 0;padding:24px 20px max(24px,env(safe-area-inset-bottom));max-height:85dvh}.fb-sheet:before{content:'';width:36px;height:4px;background:#666;border-radius:4px;justify-self:center}.mobile-nav .mobile-nav-item{min-width:0}.mobile-nav .mobile-nav-item span{font-size:9px}}
+
+.fb-fab-wrap{display:none}.fb-total th,.fb-total td{color:#bcb4d2}.fb-total:last-child th,.fb-total:last-child td{color:#e5bd91;background:#201c19}
+@media(max-width:700px){.fb-tools{display:block}.fb-selects{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.fb-selects label{min-width:0}.fb-selects select{width:100%;max-width:none}.fb-actions{display:none}.fb-stats{margin-right:-16px}.fb-stats article{flex-basis:58%;min-width:0}.fb-fab-wrap{display:block;position:fixed;right:20px;bottom:88px;z-index:18}.fb-fab{width:56px;height:56px;border:0;border-radius:18px;background:#e5ffb5;color:#101010;font-size:30px;box-shadow:0 6px 24px #0009}.fb-fab-menu{position:absolute;right:0;bottom:66px;display:grid;gap:9px;min-width:205px}.fb-fab-menu button{border:0;border-radius:24px;background:#d8ccfa;color:#17131c;padding:13px 18px;text-align:left;font-weight:600;box-shadow:0 5px 20px #0008}.fb-pay-overlay{align-items:end;padding:0}.fb-pay-overlay .fb-dialog{width:100%;border-radius:22px 22px 0 0;padding:25px 20px max(24px,env(safe-area-inset-bottom));max-height:80dvh}.fb-tools select{font-size:14px}.fb-total:last-child th,.fb-total:last-child td{background:#201c19}}
+
+.fb-selects{justify-content:flex-start!important;gap:16px!important}.fb-selects label{width:150px}.fb-grand th,.fb-grand td{color:#10110d!important;background:#e5ffb5!important;font-weight:600}.fb-grand th:first-child{background:#e5ffb5!important}.fb-total:last-child th,.fb-total:last-child td{color:#e5bd91!important;background:#201c19!important}.fb-delete{border:0!important;background:transparent!important;color:#ff9c9c!important;text-align:center;padding:8px!important}
+@media(max-width:700px){.fb-selects{display:flex!important;justify-content:flex-start!important;gap:12px!important}.fb-selects label{width:calc((100vw - 64px)/2);max-width:170px}.fb-selects select{width:100%}.fb-grand th,.fb-grand td{background:#e5ffb5!important;color:#10110d!important}.fb-total:last-child th,.fb-total:last-child td{color:#e5bd91!important;background:#201c19!important}}
+
+/* Ações ficam exclusivamente no FAB; Total usa lima suave. */
+.fb-grand th,.fb-grand td,.fb-grand th:first-child{background:#cce9a5!important;color:#171a12!important}
+.fb-grand td{border-bottom-color:#b9d794!important}
+@media(min-width:701px){.fb-fab-wrap{display:block;position:fixed;right:28px;bottom:28px;z-index:18}.fb-fab{width:56px;height:56px;border:0;border-radius:18px;background:#e5ffb5;color:#101010;font-size:30px;box-shadow:0 6px 24px #0009}.fb-fab-menu{position:absolute;right:0;bottom:66px;display:grid;gap:9px;min-width:220px}.fb-fab-menu button{border:0;border-radius:24px;background:#d8ccfa;color:#17131c;padding:13px 18px;text-align:left;font-weight:600;box-shadow:0 5px 20px #0008}}
+@media(max-width:700px){.fb-grand th,.fb-grand td,.fb-grand th:first-child{background:#cce9a5!important;color:#171a12!important}}
+
+/* Cores aprovadas para a linha Total */
+.fb-grand th,
+.fb-grand td,
+.fb-grand th:first-child {
+  background: #1e221c !important;
+  color: #5fda84 !important;
+  border-bottom-color: #303a31 !important;
+}
+
+.fb-grand th,.fb-grand td,.fb-grand th:first-child{color:#4b9962!important}
+@media(min-width:701px){.fb-actions{display:flex!important;align-items:center;justify-content:flex-end!important;gap:10px!important}.fb-actions button{font-family:inherit;font-size:12px;font-weight:600;min-height:42px}.fb-fab-wrap{display:none!important}}
+@media(max-width:700px){.fb-actions{display:none!important}.fb-fab-wrap{display:block!important}}
+
+.fb-income-grand th,.fb-income-grand td,.fb-income-grand th:first-child{background:#1e221c!important;color:#4b9962!important;border-bottom-color:#303a31!important}
+/* Rendimentos: Total mantém o mesmo verde de ponta a ponta. */
+.fb-income .fb-income-grand th,
+.fb-income .fb-income-grand td,
+.fb-income .fb-income-grand th:first-child {
+  background-color: #1e221c !important;
+  background: #1e221c !important;
+  color: #4b9962 !important;
+}
+
+.fb-error{margin:4px 0!important;padding:12px 14px!important;border:1px solid #8f3d44!important;border-radius:12px;background:#321b1f!important;color:#ffb3b8!important;font-size:13px!important;font-weight:600}
